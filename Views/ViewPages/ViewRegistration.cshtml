@@ -1,0 +1,28 @@
+﻿@model List<Student>
+
+@foreach (var item in Model)
+{
+    <div class="card card-body border-danger-subtle mb-3 border border-2 border-success">
+
+        <h4>First Name: @item.FirstName</h4>
+        <h4>Last Name: @item.LastName</h4>
+        <h4>Gender: @item.Gender</h4>
+        <h4>Date of Birth: @item.DateOfBirth</h4>
+        <h4>Email: @item.Email</h4>
+        <h4>Phone: @item.PhoneNumber</h4>
+        <h4>Country: @item.Country</h4>
+        <h4>State: @item.State</h4>
+        <h4>City: @item.City</h4>
+        <h4>Educational Qualification: @item.EducationalQualification</h4>
+        <h4>Hobbies: @item.Hobbies</h4>
+
+        @if (!string.IsNullOrEmpty(item.Avatar))
+        {
+            <div class="mt-2">
+                <img src="~/multipleuploads/@item.Avatar"
+                     alt="Avatar"
+                     style="width:150px; height:150px; object-fit:cover; border-radius:8px; border: 2px solid #28a745;" />
+            </div>
+        }
+    </div>
+}

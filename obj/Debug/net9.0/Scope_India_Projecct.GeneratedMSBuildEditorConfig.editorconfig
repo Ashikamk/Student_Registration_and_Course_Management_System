@@ -1,0 +1,257 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Scope_India_Projecct
+build_property.RootNamespace = Scope_India_Projecct
+build_property.ProjectDir = C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Coourse/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29vdXJzZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Coourse/MyCourses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29vdXJzZVxNeUNvdXJzZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Aws.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEF3cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Azure.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEF6dXJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Ccna.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXENjbmEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/DataAnalytics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERhdGFBbmFseXRpY3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/DataScience.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERhdGFTY2llbmNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Devops.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERldm9wcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/DigitalMarketing.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERpZ2l0YWxNYXJrZXRpbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/DotNet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERvdE5ldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Flutter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEZsdXR0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Ionic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXElvbmljLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Java.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEphdmEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Mean.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXE1lYW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Mern.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXE1lcm4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Network.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXE5ldHdvcmsuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Php.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFBocC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/PowerBi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFBvd2VyQmkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Python.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFB5dGhvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Rhce.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFJoY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Rhcsa.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFJoY3NhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/Testing.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFRlc3RpbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/UiUx.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFVpVXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Course/WebDesign.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXFdlYkRlc2lnbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/AwsPic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcQXdzUGljLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/AzurePic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcQXp1cmVQaWMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/DmPic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcRG1QaWMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/FlutterPic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcRmx1dHRlclBpYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/JavaPic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcSmF2YVBpYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Image/NetPic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW1hZ2VcTmV0UGljLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Shared/_AccountLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BY2NvdW50TGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXENoYW5nZVBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXENvbnRhY3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Courses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXENvdXJzZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXEVkaXRQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Email.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXEVtYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/FirstTimeLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXEZpcnN0VGltZUxvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Home.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXEhvbWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Know.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXEtub3cuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/PasswordSetup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFBhc3N3b3JkU2V0dXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Placement.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFBsYWNlbWVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/Registration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFJlZ2lzdHJhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/SwitchPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFN3aXRjaFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/VerifyEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFZlcmlmeUVtYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/VerifyOtp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFZlcmlmeU90cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/VerifyOtpForEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFZlcmlmeU90cEZvckVtYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/ViewContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFZpZXdDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/ViewPages/ViewRegistration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlld1BhZ2VzXFZpZXdSZWdpc3RyYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Desktop/Scope India Project/Scope_India_Projecct/Scope_India_Projecct/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-khajrtasdc

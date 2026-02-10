@@ -1,0 +1,174 @@
+wwwroot\5star.png
+wwwroot\css\site.css
+wwwroot\email.png
+wwwroot\favicon.ico
+wwwroot\iso_iaflogo.png
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\link.png
+wwwroot\location.png
+wwwroot\multipleuploads\03568e59-6801-4b58-89df-a5b00685c11e.jpg
+wwwroot\multipleuploads\122c8660-5946-4cd1-b8fa-91d5dd056cb9.pdf
+wwwroot\multipleuploads\12f629e8-9517-4db4-9856-2e7b9e040fa3.jpg
+wwwroot\multipleuploads\1b11d3be-dcd0-4be8-ae18-589970c0d2b4.jpg
+wwwroot\multipleuploads\39af3bd2-8e18-4205-b16a-089c692de1d0.jpg
+wwwroot\multipleuploads\43595b09-1d95-4693-a847-ff8389cccdb5.jpg
+wwwroot\multipleuploads\6af05e43-992d-4a66-9c22-5d83eeb639e6.jpg
+wwwroot\multipleuploads\7ba1ba8b-8d07-46a2-99c0-a8661dc09927.jpg
+wwwroot\multipleuploads\7e99e437-b246-4d32-89d5-a937ac195f3e.jpg
+wwwroot\multipleuploads\8a30d1af-374b-4f29-8333-cdfc3a56206b.jpg
+wwwroot\multipleuploads\9283f624-6f6a-495e-bab8-6ef6657cac4c.jpg
+wwwroot\multipleuploads\9ec5634c-85f7-4aec-a663-e5735655f80e.jpg
+wwwroot\multipleuploads\ad518f04-f8a8-49fa-9cae-30543df428c2.jpg
+wwwroot\multipleuploads\b03ecb5d-67b1-41d6-b1cc-3b95f6fc5e14.jpg
+wwwroot\multipleuploads\b1444da0-2cc3-486f-9558-624ea2f6766f.jpg
+wwwroot\multipleuploads\ddce0f08-19ae-4ebf-b087-8a56fda97740.jpg
+wwwroot\multipleuploads\df39f19d-c06d-45d8-93ca-545f6c44941a.jpg
+wwwroot\multipleuploads\e485ac1f-e818-4f9c-9844-33c3a78152b4.jpg
+wwwroot\multipleuploads\e710d270-608f-486f-93a7-bff4e4966c92.jpg
+wwwroot\multipleuploads\Screenshot (22).png
+wwwroot\multipleuploads\Screenshot (4).png
+wwwroot\person.png
+wwwroot\phone.png
+wwwroot\scope-india-aws-certification-course-(1).jpg
+wwwroot\scope-india-azure-certification-course.jpg
+wwwroot\scope-india-digital-marketing-course.jpg
+wwwroot\scope-india-dotnet-core-full-stack-course.jpg
+wwwroot\scope-india-flutter-fullstack-course.jpg
+wwwroot\scope-india-java-full-stack-course (1).jpg
+wwwroot\scope-india-logo-bird.png
+wwwroot\scope-india-logo-home-page.png
+wwwroot\slider_bg.jpg
+wwwroot\snowpark-footer-logo.png
+wwwroot\snowpark-home-icon1.png
+wwwroot\snowpark-home-icon2.png
+wwwroot\snowpark-home-icon3.png
+wwwroot\snowpark-home-icon4.png
+wwwroot\uploads\20250820_180122.jpg
+wwwroot\uploads\download (1).jpg
+wwwroot\uploads\download (2).jpg
+wwwroot\uploads\download (3).jpg
+wwwroot\uploads\images (2).jpg
+wwwroot\uploads\images.jpg
+wwwroot\uploads\Screenshot (22).png
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\css\site.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\favicon.ico
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\js\site.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\admin\Desktop\Scope India Project\Scope_India_Projecct\Scope_India_Projecct\wwwroot\lib\jquery\LICENSE.txt
